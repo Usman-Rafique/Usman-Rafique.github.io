@@ -7,9 +7,14 @@ date: 2022-03-03
 venue: 'The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2022'
 ---
 
-&emsp; &emsp; [Scott Workman](http://cs.uky.edu/~scott/),&emsp; [Muhammad Usman Rafique](http://urafique.com), &emsp; [Hunter Blanton](https://hblanton.github.io/), &emsp; [Nathan Jacobs](https://jacobsn.github.io/)
+[Scott Workman](http://cs.uky.edu/~scott/), [M. Usman Rafique](https://urafique.com/), [Hunter Blanton](https://hblanton.github.io/), [Nathan Jacobs](https://jacobsn.github.io/)
 
-##  &emsp; &emsp; [Paper](https://openaccess.thecvf.com/content/CVPR2022/papers/Workman_Revisiting_NearRemote_Sensing_With_Geospatial_Attention_CVPR_2022_paper.pdf) &emsp;  [Supplemental](https://openaccess.thecvf.com/content/CVPR2022/supplemental/Workman_Revisiting_NearRemote_Sensing_CVPR_2022_supplemental.pdf) &emsp;  [Talk](https://drive.google.com/file/d/1JCbT_o95YgZ4nDAsKTIfHQ5RhtO_UusU/view)
+<p class="artifact-links">
+  <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Workman_Revisiting_NearRemote_Sensing_With_Geospatial_Attention_CVPR_2022_paper.pdf">[Paper]</a>
+  <a href="https://openaccess.thecvf.com/content/CVPR2022/supplemental/Workman_Revisiting_NearRemote_Sensing_CVPR_2022_supplemental.pdf">[Supplemental]</a>
+  <a href="https://doi.org/10.1109/cvpr52688.2022.00182">[DOI]</a>
+  <a href="https://drive.google.com/file/d/1JCbT_o95YgZ4nDAsKTIfHQ5RhtO_UusU/view">[Talk]</a>
+</p>
 
 ## Overview
 ![Problem overview](/images/nrs_problem.png)

@@ -1,0 +1,558 @@
+# Reconciled public bibliography (29 venue-published papers, 3 preprints, 1 dissertation, 1 dataset).
+# Author names preserve exact published spelling ("Muhammad Usman Rafique" vs "M. Usman Rafique").
+
+journals:
+  - id: mohsin2026fundamental
+    title: "On the Fundamental Limits of LLMs at Scale"
+    authors:
+      - "Muhammad Ahmed Mohsin"
+      - "Muhammad Umer"
+      - "Ahsan Bilal"
+      - "Zeeshan Memon"
+      - "Muhammad Ibtsaam Qadir"
+      - "Sagnik Bhattacharya"
+      - "Hassan Rizwan"
+      - "Abhiram Rao Gorle"
+      - "Maahe Zehra Kazmi"
+      - "Ayesha Mohsin"
+      - "Ali Subhan"
+      - "M. Usman Rafique"
+      - "Zihao He"
+      - "Pulkit Mehta"
+      - "Jinda Han"
+      - "Muhammad Ali Jamshed"
+      - "Dean F. Hougen"
+      - "John M. Cioffi"
+    venue: "Transactions on Machine Learning Research (TMLR)"
+    year: 2026
+    type: journal
+    local_url: "/scaling_llm/"
+    links:
+      - label: "Paper (TMLR)"
+        url: "https://openreview.net/forum?id=BIRDGVrom8"
+      - label: "BibTeX"
+        url: "https://jmlr.org/tmlr/papers/bib/BIRDGVrom8.bib"
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2511.12869"
+    note: "Published August 2026; earlier preprint arXiv:2511.12869 (2025)."
+
+  - id: xing2023efficient
+    title: "Efficient Training on Alzheimer's Disease Diagnosis with Learnable Weighted Pooling for 3D PET Brain Image Classification"
+    authors:
+      - "Xin Xing"
+      - "Muhammad Usman Rafique"
+      - "Gongbo Liang"
+      - "Hunter Blanton"
+      - "Yu Zhang"
+      - "Chris Wang"
+      - "Nathan Jacobs"
+      - "Ai-Ling Lin"
+    venue: "Electronics"
+    year: 2023
+    type: journal
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.3390/electronics12020467"
+
+  - id: rafique2022sinkholes
+    title: "Automatic Segmentation of Sinkholes Using a Convolutional Neural Network"
+    authors:
+      - "Muhammad Usman Rafique"
+      - "Junfeng Zhu"
+      - "Nathan Jacobs"
+    venue: "Earth and Space Science"
+    year: 2022
+    type: journal
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1029/2021ea002195"
+      - label: "Dataset"
+        url: "https://doi.org/10.5281/zenodo.5789436"
+
+  - id: rafique2020tracking
+    title: "Tracking Attacks on Virtual Reality Systems"
+    authors:
+      - "Muhammad Usman Rafique"
+      - "Sen-ching S. Cheung"
+    venue: "IEEE Consumer Electronics Magazine"
+    year: 2020
+    type: journal
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/mce.2019.2953741"
+      - label: "PDF"
+        url: "/files/Tracking_Attacks_on_Virtual_Reality_Systems.pdf"
+
+  - id: rafique2019integrating
+    title: "Integrating Open-Source Tools for Embedded Software Teaching: A Case Study"
+    authors:
+      - "Muhammad Usman Rafique"
+      - "Aquil Mirza Mohammed"
+      - "Shuai Li"
+      - "Ameer Tamoor Khan"
+      - "Seifedine Kadry"
+    venue: "Advances in Engineering Education"
+    year: 2019
+    type: journal
+    links:
+      - label: "Paper"
+        url: "https://files.eric.ed.gov/fulltext/EJ1236921.pdf"
+
+  - id: muhammad2019reconfigurable
+    title: "Reconfigurable Battery Systems: A Survey on Hardware Architecture and Research Challenges"
+    authors:
+      - "Shaheer Muhammad"
+      - "M. Usman Rafique"
+      - "Shuai Li"
+      - "Zili Shao"
+      - "Qixin Wang"
+      - "Xue Liu"
+    venue: "ACM Transactions on Design Automation of Electronic Systems (TODAES)"
+    year: 2019
+    type: journal
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1145/3301301"
+      - label: "PDF"
+        url: "/files/Survey_Reconfigurable_Batteries_3301301.pdf"
+
+  - id: li2018novel
+    title: "A Novel Recurrent Neural Network for Manipulator Control with Improved Noise Tolerance"
+    authors:
+      - "Shuai Li"
+      - "Huanqing Wang"
+      - "Muhammad Usman Rafique"
+    venue: "IEEE Transactions on Neural Networks and Learning Systems (TNNLS)"
+    year: 2018
+    type: journal
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/tnnls.2017.2672989"
+      - label: "PDF"
+        url: "/files/A_Novel_Recurrent_Neural_Network_for_Manipulator_Control_With_Improved_Noise_Tolerance.pdf"
+
+  - id: muhammad2017robust
+    title: "A Robust Algorithm for State-of-Charge Estimation with Gain Optimization"
+    authors:
+      - "Shaheer Muhammad"
+      - "Muhammad Usman Rafique"
+      - "Shuai Li"
+      - "Zili Shao"
+      - "Qixin Wang"
+      - "Nan Guan"
+    venue: "IEEE Transactions on Industrial Informatics (TII)"
+    year: 2017
+    type: journal
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/tii.2017.2699219"
+      - label: "PDF"
+        url: "/files/A_Robust_Algorithm_for_State-of-Charge_Estimation_With_Gain_Optimization.pdf"
+
+  - id: li2017distributed
+    title: "Distributed Recurrent Neural Networks for Cooperative Control of Manipulators: A Game-Theoretic Perspective"
+    authors:
+      - "Shuai Li"
+      - "Jinbo He"
+      - "Yangming Li"
+      - "Muhammad Usman Rafique"
+    venue: "IEEE Transactions on Neural Networks and Learning Systems (TNNLS)"
+    year: 2017
+    type: journal
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/tnnls.2016.2516565"
+      - label: "PDF"
+        url: "/files/Distributed_Recurrent_Neural_Networks_for_Cooperative_Control_of_Manipulators_A_Game-Theoretic_Perspective.pdf"
+
+  - id: alam2015mobile
+    title: "Mobile Robot Path Planning in Static Environments Using Particle Swarm Optimization"
+    authors:
+      - "M. Shahab Alam"
+      - "M. Usman Rafique"
+      - "M. Umer Khan"
+    venue: "International Journal of Computer Science and Electronics Engineering (IJCSEE)"
+    year: 2015
+    type: journal
+    links:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2008.10000"
+
+conferences:
+  - id: workman2023handling
+    title: "Handling Image and Label Resolution Mismatch in Remote Sensing"
+    authors:
+      - "Scott Workman"
+      - "Armin Hadzic"
+      - "M. Usman Rafique"
+    venue: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+    year: 2023
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/wacv56688.2023.00370"
+      - label: "PDF"
+        url: "https://openaccess.thecvf.com/content/WACV2023/papers/Workman_Handling_Image_and_Label_Resolution_Mismatch_in_Remote_Sensing_WACV_2023_paper.pdf"
+
+  - id: zhang2023crossadapt
+    title: "CrossAdapt: Cross-Scene Adaptation for Multi-Domain Depth Estimation"
+    authors:
+      - "Yu Zhang"
+      - "M. Usman Rafique"
+      - "Gordon Christie"
+      - "Nathan Jacobs"
+    venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)"
+    year: 2023
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/igarss52108.2023.10282563"
+      - label: "PDF"
+        url: "/files/CrossAdapt_Cross-Scene_Adaptation_for_Multi-Domain_Depth_Estimation.pdf"
+
+  - id: zhang2023crossseg
+    title: "CrossSeg: Cross-Scene Few-Shot Aerial Segmentation using Probabilistic Prototypes"
+    authors:
+      - "Yu Zhang"
+      - "M. Usman Rafique"
+      - "Nathan Jacobs"
+    venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)"
+    year: 2023
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/igarss52108.2023.10283144"
+
+  - id: workman2022revisiting
+    title: "Revisiting Near/Remote Sensing with Geospatial Attention"
+    authors:
+      - "Scott Workman"
+      - "M. Usman Rafique"
+      - "Hunter Blanton"
+      - "Nathan Jacobs"
+    venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    year: 2022
+    type: conference
+    local_url: "/revisiting_nrs/"
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/cvpr52688.2022.00182"
+      - label: "PDF"
+        url: "https://openaccess.thecvf.com/content/CVPR2022/papers/Workman_Revisiting_NearRemote_Sensing_With_Geospatial_Attention_CVPR_2022_paper.pdf"
+      - label: "Supplemental"
+        url: "https://openaccess.thecvf.com/content/CVPR2022/supplemental/Workman_Revisiting_NearRemote_Sensing_CVPR_2022_supplemental.pdf"
+
+  - id: brodie2021hierarchical
+    title: "Hierarchical Probabilistic Embeddings for Multi-View Image Classification"
+    authors:
+      - "Benjamin Brodie"
+      - "Subash Khanal"
+      - "Muhammad Usman Rafique"
+      - "Connor Greenwell"
+      - "Nathan Jacobs"
+    venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)"
+    year: 2021
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/igarss47720.2021.9554405"
+      - label: "PDF"
+        url: "/files/Hierarchical_Probabilistic_Embeddings_for_Multi-View_Image_Classification.pdf"
+
+  - id: rafique2021unifying
+    title: "Unifying Guided and Unguided Outdoor Image Synthesis"
+    authors:
+      - "Muhammad Usman Rafique"
+      - "Yu Zhang"
+      - "Benjamin Brodie"
+      - "Nathan Jacobs"
+    venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), NTIRE"
+    year: 2021
+    type: workshop
+    local_url: "/un_guided/"
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/cvprw53098.2021.00087"
+      - label: "PDF"
+        url: "https://openaccess.thecvf.com/content/CVPR2021W/NTIRE/papers/Rafique_Unifying_Guided_and_Unguided_Outdoor_Image_Synthesis_CVPRW_2021_paper.pdf"
+      - label: "Code"
+        url: "https://github.com/mvrl/un_guided"
+
+  - id: workman2020single
+    title: "Single Image Cloud Detection via Multi-Image Fusion"
+    authors:
+      - "Scott Workman"
+      - "M. Usman Rafique"
+      - "Hunter Blanton"
+      - "Connor Greenwell"
+      - "Nathan Jacobs"
+    venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)"
+    year: 2020
+    type: conference
+    local_url: "/cloud20/"
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/igarss39084.2020.9323759"
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2007.15144"
+
+  - id: xing2020dynamic
+    title: "Dynamic Image for 3d MRI Image Alzheimer's disease classification"
+    authors:
+      - "Xin Xing"
+      - "Gongbo Liang"
+      - "Hunter Blanton"
+      - "Muhammad Usman Rafique"
+      - "Chris Wang"
+      - "Ai-Ling Lin"
+      - "Nathan Jacobs"
+    venue: "European Conference on Computer Vision Workshops (ECCVW), BioImage Computing"
+    year: 2020
+    type: workshop
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1007/978-3-030-66415-2_23"
+
+  - id: rafique2020gaf
+    title: "Generative Appearance Flow: A Hybrid Approach for Outdoor View Synthesis"
+    authors:
+      - "M. Usman Rafique"
+      - "Hunter Blanton"
+      - "Noah Snavely"
+      - "Nathan Jacobs"
+    venue: "British Machine Vision Conference (BMVC)"
+    year: 2020
+    type: conference
+    local_url: "/gaf/"
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.5244/c.34.15"
+      - label: "Code"
+        url: "https://github.com/Usman-Rafique/gaf"
+      - label: "Dataset"
+        url: "https://mvrl.github.io/GAF/"
+
+  - id: rafique2019fusion
+    title: "Weakly Supervised Fusion of Multiple Overhead Images"
+    authors:
+      - "Muhammad Usman Rafique"
+      - "Hunter Blanton"
+      - "Nathan Jacobs"
+    venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), EarthVision"
+    year: 2019
+    type: workshop
+    local_url: "/publication/2019-Fusion-CVPRW"
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/cvprw.2019.00189"
+      - label: "Code"
+        url: "https://github.com/UkyVision/weakly-supervised-image-fusion"
+
+  - id: rafique2019building
+    title: "Weakly Supervised Building Segmentation from Aerial Images"
+    authors:
+      - "Muhammad Usman Rafique"
+      - "Nathan Jacobs"
+    venue: "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)"
+    year: 2019
+    type: conference
+    local_url: "/publication/weak-seg"
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/igarss.2019.8898812"
+      - label: "PDF"
+        url: "/files/Weak_Building_Segmentation_Camera_Ready.pdf"
+      - label: "Code"
+        url: "https://github.com/UkyVision/weakly-supervised-segmentation"
+
+  - id: cheung2018privacy
+    title: "Privacy-Preserving Distributed Deep Learning with Privacy Transformations"
+    authors:
+      - "Sen-ching S. Cheung"
+      - "Muhammad Usman Rafique"
+      - "Wai-tian Tan"
+    venue: "IEEE International Workshop on Information Forensics and Security (WIFS)"
+    year: 2018
+    type: workshop
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/wifs.2018.8630790"
+
+  - id: jacobs2018weakly
+    title: "A weakly supervised approach for estimating spatial density functions from high-resolution satellite imagery"
+    authors:
+      - "Nathan Jacobs"
+      - "Adam Kraft"
+      - "Muhammad Usman Rafique"
+      - "Ranti Dev Sharma"
+    venue: "Proceedings of the 26th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems"
+    year: 2018
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1145/3274895.3274934"
+
+  - id: su2017rgbd
+    title: "RGB-D Camera Network Calibration and Streaming for 3D Telepresence in Large Environment"
+    authors:
+      - "Po-Chang Su"
+      - "Ju Shen"
+      - "Muhammad Usman Rafique"
+    venue: "IEEE Third International Conference on Multimedia Big Data (BigMM)"
+    year: 2017
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/bigmm.2017.83"
+      - label: "PDF"
+        url: "/files/RGB-D_Camera_Network_Calibration_and_Streaming_for_3D_Telepresence_in_Large_Environment.pdf"
+
+  - id: alam2016swarm
+    title: "Swarm intelligence based multi-objective path planning in environments cluttered with danger sources"
+    authors:
+      - "Muhammad Shahab Alam"
+      - "Muhammad Usman Rafique"
+      - "Zareena Kauser"
+      - "Muhammad Muneeb Saleem"
+    venue: "17th International Conference on Mechatronics (Mechatronika)"
+    year: 2016
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://ieeexplore.ieee.org/document/7827853"
+
+  - id: steinhorst2016distributed
+    title: "Distributed reconfigurable Battery System Management Architectures"
+    authors:
+      - "Sebastian Steinhorst"
+      - "Zili Shao"
+      - "Samarjit Chakraborty"
+      - "Matthias Kauer"
+      - "Shuai Li"
+      - "Martin Lukasiewycz"
+      - "Swaminathan Narayanaswamy"
+      - "Muhammad Usman Rafique"
+      - "Qixin Wang"
+    venue: "21st Asia and South Pacific Design Automation Conference (ASP-DAC)"
+    year: 2016
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/aspdac.2016.7428049"
+
+  - id: alam2015iccar
+    title: "Mobile robot path planning in environments cluttered with non-convex obstacles using particle swarm optimization"
+    authors:
+      - "Muhammad Shahab Alam"
+      - "Muhammad Usman Rafique"
+    venue: "International Conference on Control, Automation and Robotics (ICCAR)"
+    year: 2015
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/iccar.2015.7165997"
+      - label: "PDF"
+        url: "/files/Mobile_robot_path_planning_in_environments_cluttered_with_non-convex_obstacles_using_particle_swarm_optimization.pdf"
+
+  - id: rafique2010modified
+    title: "Modified trajectory shaping guidance for autonomous parallel parking"
+    authors:
+      - "Muhammad Usman Rafique"
+      - "Kunwar Faraz"
+    venue: "IEEE Conference on Robotics, Automation and Mechatronics (RAM)"
+    year: 2010
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/ramech.2010.5513151"
+
+  - id: rafique2010guidance
+    title: "Guidance based autonomous parking assistant"
+    authors:
+      - "Muhammad Usman Rafique"
+      - "Kunwar Faraz"
+    venue: "2nd International Conference on Industrial Mechatronics and Automation (ICIMA)"
+    year: 2010
+    type: conference
+    links:
+      - label: "Paper"
+        url: "https://doi.org/10.1109/icindma.2010.5538306"
+
+preprints:
+  - id: bilal2026s3
+    title: "S3: Stratified Scaling Search for Test-Time in Diffusion Language Models"
+    authors:
+      - "Ahsan Bilal"
+      - "Muhammad Ahmed Mohsin"
+      - "Muhammad Umer"
+      - "Asad Aali"
+      - "Muhammad Usman Khanzada"
+      - "Muhammad Usman Rafique"
+      - "Zihao He"
+      - "Emily Fox"
+      - "Dean F. Hougen"
+    venue: "arXiv preprint arXiv:2604.06260"
+    year: 2026
+    type: preprint
+    links:
+      - label: "Paper"
+        url: "https://arxiv.org/abs/2604.06260"
+      - label: "PDF"
+        url: "https://arxiv.org/pdf/2604.06260"
+
+  - id: nasri2026time
+    title: "Time Flies: Preserving Temporal Information in Video LLMs at Ultra-Low Token Budgets"
+    authors:
+      - "Ahmed Nasri"
+      - "Ahmed Farrag"
+      - "M. Usman Rafique"
+    venue: "arXiv preprint arXiv:2612.12221"
+    year: 2026
+    type: preprint
+    links:
+      - label: "Paper"
+        url: "https://arxiv.org/abs/2612.12221"
+      - label: "PDF"
+        url: "https://arxiv.org/pdf/2612.12221"
+
+  - id: zhang2026seen2map
+    title: "Seen2Map: Generative 3D Scene Priors for Active Mapping"
+    authors:
+      - "Jiahui Zhang"
+      - "Feng Qiao"
+      - "M. Usman Rafique"
+      - "Yu Zhang"
+    venue: "arXiv preprint arXiv:2612.12324"
+    year: 2026
+    type: preprint
+    links:
+      - label: "Paper"
+        url: "https://arxiv.org/abs/2612.12324"
+      - label: "PDF"
+        url: "https://arxiv.org/pdf/2612.12324"
+
+dissertation_and_datasets:
+  - id: rafique2021dissertation
+    title: "Weakly Supervised Learning for Multi-Image Synthesis"
+    authors:
+      - "Muhammad Usman Rafique"
+    venue: "Ph.D. Dissertation, University of Kentucky, Electrical and Computer Engineering"
+    year: 2021
+    type: dissertation
+    links:
+      - label: "Dissertation"
+        url: "https://uknowledge.uky.edu/ece_etds/171/"
+    note: "Advisors: Nathan Jacobs and Samson Cheung."
+
+  - id: zhu2021sinkholes
+    title: "An Image Dataset for Training Deep Learning Segmentation Models to Identify Karst Sinkholes"
+    authors:
+      - "Junfeng Zhu"
+      - "Muhammad Usman Rafique"
+      - "Nathan Jacobs"
+    venue: "Zenodo"
+    year: 2021
+    type: dataset
+    links:
+      - label: "Dataset"
+        url: "https://doi.org/10.5281/zenodo.5789436"

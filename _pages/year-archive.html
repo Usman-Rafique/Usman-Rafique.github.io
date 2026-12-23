@@ -1,19 +1,21 @@
 ---
 layout: archive
 permalink: /year-archive/
-title: "Blog posts"
-author_profile: true
+title: "Writing"
+description: "Essays and notes on peer review, computer vision, and machine learning."
 redirect_from:
   - /wordpress/blog-posts/
 ---
 
-{% include base_path %}
-{% capture written_year %}'None'{% endcapture %}
-{% for post in site.posts %}
-  {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
-  {% if year != written_year %}
-    <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
-    {% capture written_year %}{{ year }}{% endcapture %}
-  {% endif %}
-  {% include archive-single.html %}
-{% endfor %}
+<p class="page-intro">Dated essays and reflections on peer review, conference service, and machine learning.</p>
+
+<ul class="dated-list">
+  {% for post in site.posts %}
+    <li class="dated-row">
+      <span class="dated-row__date">{{ post.date | date: "%b %Y" }}</span>
+      <div class="dated-row__content">
+        <a class="dated-row__title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

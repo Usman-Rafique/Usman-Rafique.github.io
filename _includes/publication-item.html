@@ -1,0 +1,102 @@
+{% assign pub = include.pub %}
+{% assign item_tag = include.tag | default: "li" %}
+
+{% assign local_href = nil %}
+{% if pub.local_url and pub.local_url != "" %}
+  {% assign local_first = pub.local_url | slice: 0, 1 %}
+  {% if pub.local_url contains "://" %}
+    {% assign local_href = pub.local_url %}
+  {% elsif local_first == "/" %}
+    {% assign local_href = pub.local_url | relative_url %}
+  {% else %}
+    {% assign local_href = pub.local_url | prepend: "/" | relative_url %}
+  {% endif %}
+{% endif %}
+
+{% assign title_href = local_href %}
+{% if title_href == nil and pub.links %}
+  {% for link in pub.links %}
+    {% if link.url and link.url != "" %}
+      {% assign l_first = link.url | slice: 0, 1 %}
+      {% if link.url contains "://" or link.url contains "mailto:" %}
+        {% assign title_href = link.url %}
+      {% elsif l_first == "#" %}
+        {% assign title_href = link.url %}
+      {% elsif l_first == "/" %}
+        {% assign title_href = link.url | relative_url %}
+      {% else %}
+        {% assign title_href = link.url | prepend: "/" | relative_url %}
+      {% endif %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% assign authors_html = nil %}
+{% if pub.authors %}
+  {% if pub.authors.first %}
+    {% assign authors_raw = pub.authors | join: ", " %}
+  {% else %}
+    {% assign authors_raw = pub.authors %}
+  {% endif %}
+  {% assign authors_html = authors_raw | replace: "Muhammad Usman Rafique", "<strong>Muhammad Usman Rafique</strong>" | replace: "M. Usman Rafique", "<strong>M. Usman Rafique</strong>" %}
+{% endif %}
+
+{% assign has_project_link_in_links = false %}
+{% assign has_other_links = false %}
+{% if pub.links %}
+  {% for link in pub.links %}
+    {% if link.url and link.url != "" and link.label and link.label != "" %}
+      {% assign has_other_links = true %}
+      {% assign lower_label = link.label | downcase %}
+      {% if lower_label == "project" %}
+        {% assign has_project_link_in_links = true %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+<{{ item_tag }} class="pub-item"{% if pub.id %} id="pub-{{ pub.id }}"{% endif %}>
+  <div class="pub-item__title">
+    {% if title_href %}
+      <a href="{{ title_href }}">{{ pub.title }}</a>
+    {% else %}
+      {{ pub.title }}
+    {% endif %}
+  </div>
+
+  {% if authors_html %}
+    <div class="pub-item__authors">{{ authors_html }}</div>
+  {% endif %}
+
+  {% if pub.venue or pub.year or pub.note %}
+    <div class="pub-item__venue">
+      {% if pub.venue and pub.venue != "" %}<em>{{ pub.venue }}</em>{% endif %}{% if pub.year %}{% assign year_str = pub.year | append: "" %}{% unless pub.venue contains year_str %}{% if pub.venue and pub.venue != "" %}, {% endif %}{{ pub.year }}{% endunless %}{% endif %}{% if pub.note and pub.note != "" %} <span class="pub-item__note">&middot; {{ pub.note }}</span>{% endif %}
+    </div>
+  {% endif %}
+
+  {% if local_href or has_other_links %}
+    <div class="pub-item__links">
+      {% if local_href and has_project_link_in_links == false %}
+        <a class="meta-link" href="{{ local_href }}">[Project]</a>
+      {% endif %}
+      {% if pub.links %}
+        {% for link in pub.links %}
+          {% if link.url and link.url != "" and link.label and link.label != "" %}
+            {% assign l_first = link.url | slice: 0, 1 %}
+            {% if link.url contains "://" or link.url contains "mailto:" %}
+              {% assign l_href = link.url %}
+            {% elsif l_first == "#" %}
+              {% assign l_href = link.url %}
+            {% elsif l_first == "/" %}
+              {% assign l_href = link.url | relative_url %}
+            {% else %}
+              {% assign l_href = link.url | prepend: "/" | relative_url %}
+            {% endif %}
+            <a class="meta-link" href="{{ l_href }}">[{{ link.label }}]</a>
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+    </div>
+  {% endif %}
+</{{ item_tag }}>

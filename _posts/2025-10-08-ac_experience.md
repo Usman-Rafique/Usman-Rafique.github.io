@@ -9,10 +9,10 @@ tags:
   - cvpr
   - area chair
 ---
-# ICCV 2025 Area Chair Experience
-
-<img src="/images/Bixby_bridge.png" alt="A picture of a high bridge, with ocean to the right side" width="900"/>
-Bixby Creek Bridge, Monterey Bay, CA. Photo taken after AC duties, Sep 2025
+<figure class="post-figure">
+  <img src="/images/Bixby_bridge.png" alt="Bixby Creek Bridge along the coast of Monterey Bay, California" loading="lazy">
+  <figcaption>Bixby Creek Bridge, Monterey Bay, CA. Photo taken after AC duties, Sep 2025.</figcaption>
+</figure>
 
 ***
 

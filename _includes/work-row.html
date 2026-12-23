@@ -1,0 +1,142 @@
+{% assign item = include.item %}
+{% assign heading_tag = include.heading_level | default: "h3" %}
+
+{% assign img_src = nil %}
+{% assign img_href = nil %}
+{% if item.image and item.image != "" %}
+  {% assign img_first = item.image | slice: 0, 1 %}
+  {% if item.image contains "://" %}
+    {% assign img_src = item.image %}
+  {% elsif img_first == "/" %}
+    {% assign img_src = item.image | relative_url %}
+  {% else %}
+    {% assign img_src = item.image | prepend: "/" | relative_url %}
+  {% endif %}
+
+  {% assign raw_img_link = item.image_link | default: item.image %}
+  {% assign img_link_first = raw_img_link | slice: 0, 1 %}
+  {% if raw_img_link contains "://" %}
+    {% assign img_href = raw_img_link %}
+  {% elsif img_link_first == "#" %}
+    {% assign img_href = raw_img_link %}
+  {% elsif img_link_first == "/" %}
+    {% assign img_href = raw_img_link | relative_url %}
+  {% else %}
+    {% assign img_href = raw_img_link | prepend: "/" | relative_url %}
+  {% endif %}
+{% endif %}
+
+{% assign raw_title_url = item.title_url | default: item.local_url %}
+{% if raw_title_url == nil or raw_title_url == "" %}
+  {% if item.links %}
+    {% for link in item.links %}
+      {% if link.url and link.url != "" %}
+        {% assign raw_title_url = link.url %}
+        {% break %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+{% endif %}
+
+{% assign title_href = nil %}
+{% if raw_title_url and raw_title_url != "" %}
+  {% assign title_first = raw_title_url | slice: 0, 1 %}
+  {% if raw_title_url contains "://" or raw_title_url contains "mailto:" %}
+    {% assign title_href = raw_title_url %}
+  {% elsif title_first == "#" %}
+    {% assign title_href = raw_title_url %}
+  {% elsif title_first == "/" %}
+    {% assign title_href = raw_title_url | relative_url %}
+  {% else %}
+    {% assign title_href = raw_title_url | prepend: "/" | relative_url %}
+  {% endif %}
+{% endif %}
+
+{% assign authors_html = nil %}
+{% if item.authors %}
+  {% if item.authors.first %}
+    {% assign authors_raw = item.authors | join: ", " %}
+  {% else %}
+    {% assign authors_raw = item.authors %}
+  {% endif %}
+  {% assign authors_html = authors_raw | replace: "Muhammad Usman Rafique", "<strong>Muhammad Usman Rafique</strong>" | replace: "M. Usman Rafique", "<strong>M. Usman Rafique</strong>" %}
+{% endif %}
+
+{% assign venue_display = nil %}
+{% if item.venue and item.venue != "" %}
+  {% assign venue_display = item.venue %}
+  {% if item.year %}
+    {% assign year_str = item.year | append: "" %}
+    {% unless venue_display contains year_str %}
+      {% assign venue_display = venue_display | append: ", " | append: year_str %}
+    {% endunless %}
+  {% endif %}
+{% elsif item.year %}
+  {% assign venue_display = item.year | append: "" %}
+{% endif %}
+
+{% assign has_links = false %}
+{% if item.links %}
+  {% for link in item.links %}
+    {% if link.url and link.url != "" and link.label and link.label != "" %}
+      {% assign has_links = true %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+<article class="work-row {% if img_src %}work-row--has-media{% else %}work-row--text-only{% endif %}"{% if item.id %} id="work-{{ item.id }}"{% endif %}>
+  {% if img_src %}
+    <div class="work-row__media">
+      <a class="work-row__media-link" href="{{ img_href }}">
+        <img src="{{ img_src }}" alt="{{ item.image_alt | default: item.title | escape }}" width="{{ item.image_width | default: 400 }}" height="{{ item.image_height | default: 250 }}"{% unless include.eager %} loading="lazy"{% endunless %}>
+      </a>
+    </div>
+  {% endif %}
+
+  <div class="work-row__body">
+    <{{ heading_tag }} class="work-row__title">
+      {% if title_href %}
+        <a href="{{ title_href }}">{{ item.title }}</a>
+      {% else %}
+        {{ item.title }}
+      {% endif %}
+    </{{ heading_tag }}>
+
+    {% if item.context and item.context != "" %}
+      <p class="work-row__byline">{{ item.context }}</p>
+    {% elsif authors_html or venue_display %}
+      <p class="work-row__byline">
+        {% if authors_html %}{{ authors_html }}{% endif %}{% if authors_html and venue_display %} &middot; {% endif %}{% if venue_display %}<span class="work-row__venue">{{ venue_display }}</span>{% endif %}
+      </p>
+    {% endif %}
+
+    {% if item.description and item.description != "" %}
+      <p class="work-row__desc">{{ item.description }}</p>
+    {% endif %}
+
+    {% if item.contribution and item.contribution != "" %}
+      <p class="work-row__contribution"><strong>Contribution:</strong> {{ item.contribution }}</p>
+    {% endif %}
+
+    {% if has_links %}
+      <p class="work-row__links">
+        {% for link in item.links %}
+          {% if link.url and link.url != "" and link.label and link.label != "" %}
+            {% assign l_first = link.url | slice: 0, 1 %}
+            {% if link.url contains "://" or link.url contains "mailto:" %}
+              {% assign l_href = link.url %}
+            {% elsif l_first == "#" %}
+              {% assign l_href = link.url %}
+            {% elsif l_first == "/" %}
+              {% assign l_href = link.url | relative_url %}
+            {% else %}
+              {% assign l_href = link.url | prepend: "/" | relative_url %}
+            {% endif %}
+            <a class="meta-link" href="{{ l_href }}">[{{ link.label }}]</a>
+          {% endif %}
+        {% endfor %}
+      </p>
+    {% endif %}
+  </div>
+</article>

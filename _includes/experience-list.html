@@ -1,0 +1,133 @@
+{% assign mode = include.mode | default: "compact" %}
+{% assign exp_items = include.items %}
+{% if exp_items == nil %}
+  {% if include.section and site.data.experience[include.section] %}
+    {% assign exp_items = site.data.experience[include.section] %}
+  {% elsif site.data.experience.industry %}
+    {% assign exp_items = site.data.experience.industry %}
+  {% elsif site.data.experience.roles %}
+    {% assign exp_items = site.data.experience.roles %}
+  {% else %}
+    {% assign exp_items = site.data.experience %}
+  {% endif %}
+{% endif %}
+
+{% assign max_items = include.limit | default: 0 | plus: 0 %}
+{% assign shown_count = 0 %}
+
+{% if mode == "compact" %}
+  <ul class="dated-list experience-list--compact">
+    {% for role in exp_items %}
+      {% if include.homepage_only and role.homepage != true %}
+        {% continue %}
+      {% endif %}
+      {% if max_items > 0 and shown_count >= max_items %}
+        {% break %}
+      {% endif %}
+      {% assign shown_count = shown_count | plus: 1 %}
+
+      {% assign role_dates = role.compact_dates | default: role.period | default: role.dates %}
+      {% assign role_org = role.organization | default: role.company | default: role.employer %}
+      {% assign role_title = role.title | default: role.role %}
+      {% assign role_summary = role.homepage_summary | default: role.summary %}
+
+      <li class="dated-row dated-row--wide-date">
+        <span class="dated-row__date">{{ role_dates }}</span>
+        <div class="dated-row__content">
+          <span class="dated-row__heading">{{ role_org }}</span>{% if role_title %}<span class="dated-row__meta"> &mdash; {{ role_title }}</span>{% endif %}
+          {% if role_summary and role_summary != "" %}
+            <p class="dated-row__summary">{{ role_summary }}</p>
+          {% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <div class="experience-list--full">
+    {% for role in exp_items %}
+      {% if max_items > 0 and shown_count >= max_items %}
+        {% break %}
+      {% endif %}
+      {% assign shown_count = shown_count | plus: 1 %}
+
+      {% assign role_dates = role.period | default: role.dates | default: role.compact_dates %}
+      {% assign role_org = role.organization | default: role.company | default: role.employer %}
+      {% assign role_title = role.title | default: role.role %}
+      {% assign role_summary = role.summary %}
+      {% if role_summary == nil or role_summary == "" %}
+        {% unless role.bullets and role.bullets.size > 0 %}
+          {% assign role_summary = role.homepage_summary %}
+        {% endunless %}
+      {% endif %}
+
+      <article class="experience-entry"{% if role.id %} id="exp-{{ role.id }}"{% endif %}>
+        <div class="experience-entry__header">
+          <div class="experience-entry__heading">
+            <h3 class="experience-entry__title">
+              {{ role_title }}{% if role.scope and role.scope != "" %} <span class="muted">&mdash; {{ role.scope }}</span>{% endif %}
+            </h3>
+            <div class="experience-entry__org">
+              {% if role.organization_url and role.organization_url != "" %}
+                <a href="{{ role.organization_url }}">{{ role_org }}</a>
+              {% else %}
+                {{ role_org }}
+              {% endif %}
+              {% if role.location and role.location != "" %} &middot; {{ role.location }}{% endif %}
+            </div>
+          </div>
+          {% if role_dates and role_dates != "" %}
+            <span class="experience-entry__dates">{{ role_dates }}</span>
+          {% endif %}
+        </div>
+
+        {% if role_summary and role_summary != "" and role.show_summary_in_full != false %}
+          <p class="experience-entry__summary">{{ role_summary }}</p>
+        {% endif %}
+
+        {% if role.bullets and role.bullets.size > 0 %}
+          <ul class="experience-entry__bullets">
+            {% for bullet in role.bullets %}
+              {% if bullet.text %}
+                <li>{% if bullet.label %}<strong>{{ bullet.label }}:</strong> {% endif %}{{ bullet.text }}</li>
+              {% else %}
+                <li>{{ bullet }}</li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        {% endif %}
+
+        {% if role.research_prototypes and role.research_prototypes.size > 0 %}
+          <h4 class="experience-entry__subhead">Research &amp; prototypes</h4>
+          <ul class="experience-entry__bullets">
+            {% for bullet in role.research_prototypes %}
+              {% if bullet.text %}
+                <li>{% if bullet.label %}<strong>{{ bullet.label }}:</strong> {% endif %}{{ bullet.text }}</li>
+              {% else %}
+                <li>{{ bullet }}</li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        {% endif %}
+
+        {% if role.subsections and role.subsections.size > 0 %}
+          {% for sub in role.subsections %}
+            {% if sub.heading %}
+              <h4 class="experience-entry__subhead">{{ sub.heading }}</h4>
+            {% endif %}
+            {% if sub.bullets and sub.bullets.size > 0 %}
+              <ul class="experience-entry__bullets">
+                {% for bullet in sub.bullets %}
+                  {% if bullet.text %}
+                    <li>{% if bullet.label %}<strong>{{ bullet.label }}:</strong> {% endif %}{{ bullet.text }}</li>
+                  {% else %}
+                    <li>{{ bullet }}</li>
+                  {% endif %}
+                {% endfor %}
+              </ul>
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+{% endif %}

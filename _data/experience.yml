@@ -1,0 +1,112 @@
+# Public experience, education, service, and skills snapshot.
+# Uses consistent month-year precision across the employment timeline.
+
+industry:
+  - organization: "Zoox"
+    title: "Senior Software Engineer"
+    scope: "Machine Learning · Behavior Autonomy"
+    period: "Feb 2025 – Present"
+    homepage_summary: "Data scaling, curation, and evaluation controls for imitation learning and reinforcement learning behavior autonomy policies—decoupling training stages, diagnosing failure modes, and preventing train/validation overlap."
+    bullets:
+      - "Own reproducible curation, versioning, and coordinated releases of training datasets and geographic refreshes for learned driving policies, uniting collaborators' data sources, maneuver-aware sampling, and pre-release coverage and regression checks."
+      - "Unblocked model-scaling experiments by decoupling imitation learning and reinforcement learning data pipelines so each training stage selects and iterates on datasets independently."
+      - "Implemented and merged configurable multi-phase imitation learning within the shared training pipeline, enabling independent per-stage datasets, learning schedules, and checkpoint handoffs."
+      - "Established cross-team fleet-data sharing between training and validation, implementing train/validation overlap filtering and baseline-dataset visibility so validation teams can inspect model training inputs."
+      - "Improved reinforcement learning data-generation resource efficiency by tuning worker memory against paired baseline runs and shipping the validated configuration; mentored an engineer on a scoped ML project and contributed reusable scenario-mining templates, office hours, and data-quality reviews."
+    research_prototypes:
+      - "Matched-scenario studies comparing imitation learning, reinforcement learning, and fine-tuning stages, using replay checks and error analyses to assess stage-specific failures and evaluation reliability."
+      - "Investigations into temporal leakage and harder held-out evaluation subsets, preparing a revised validation split and diagnostic datasets under review for integration."
+      - "Co-developed a failure-driven scenario retrieval prototype to surface candidate training examples from driving failures, alongside exploratory offline driving-quality scoring."
+
+  - organization: "Toyota Automated Logistics"
+    title: "Senior Machine Learning Engineer"
+    scope: "Applied Computer Vision & Robotics"
+    period: "Aug 2023 – Feb 2025"
+    homepage_summary: "RGB/depth perception modeling for robotic picking and depalletizing, combining segmentation, grasp prediction, continual learning, and vision-language workflows for dataset curation and model training."
+    bullets:
+      - "Developed RGB and depth perception models for robotic picking and depalletizing, combining object segmentation and grasp prediction."
+      - "Applied continual learning to adapt warehouse perception models to new object distributions and environments while preserving prior performance."
+      - "Integrated vision-language models and Segment Anything into dataset curation and model training workflows."
+
+  - organization: "Kitware"
+    title: "Senior Research and Development Engineer"
+    scope: "Computer Vision"
+    period: "Aug 2021 – Apr 2023"
+    homepage_summary: "Computer vision R&D for overhead-image change detection, novel-view synthesis, person identification, and atmospheric-turbulence correction, including AWS deployment."
+    bullets:
+      - "Researched computer vision methods for overhead-image change detection, person identification, novel-view synthesis, and atmospheric-turbulence correction."
+      - "Built broad-area satellite change detection and higher-resolution characterization pipelines, including inference optimization and AWS deployment."
+
+earlier:
+  - organization: "University of Kentucky"
+    title: "Graduate Research Assistant"
+    period: "Aug 2016 – Jul 2021"
+    summary: "Ph.D. research in the Multimodal Vision Research Lab on weakly supervised image synthesis, segmentation, and multi-image fusion, with released code and datasets."
+
+  - organization: "Hong Kong Polytechnic University"
+    title: "Research Assistant"
+    period: "Jun 2015 – Jul 2016"
+    summary: "Researched reconfigurable battery systems and recurrent neural networks for robotic manipulator control; served as graduate teaching assistant for Introduction to Robotics."
+
+  - organization: "Air University"
+    title: "Lecturer"
+    period: "Sep 2010 – Jun 2015"
+    summary: "Taught robotics, embedded systems, and mechatronics design courses, supervised student projects, and organized autonomous robot competitions."
+
+  - organization: "SUPARCO"
+    title: "R&D Engineer"
+    period: "Jul 2007 – Aug 2008"
+    summary: "Worked in the Attitude and Orbit Control System laboratory."
+
+education:
+  - degree: "Ph.D., Electrical Engineering"
+    institution: "University of Kentucky"
+    period: "2016 – 2021"
+    year: 2021
+    details: "Dissertation: Weakly Supervised Learning for Multi-Image Synthesis. Advisors: Nathan Jacobs and Samson Cheung."
+
+  - degree: "M.S., Mechatronics"
+    institution: "National University of Sciences and Technology (NUST), Pakistan"
+    period: "2008 – 2010"
+    year: 2010
+
+  - degree: "B.E., Mechatronics"
+    institution: "National University of Sciences and Technology (NUST), Pakistan"
+    period: "2003 – 2007"
+    year: 2007
+
+service:
+  area_chair:
+    - role: "Area Chair"
+      venue: "CVPR 2028"
+    - role: "Senior Program Committee"
+      venue: "AAAI 2027"
+    - role: "Area Chair"
+      venue: "ICCV 2025"
+      details: "Oversaw 20 submissions."
+  outstanding_reviewer:
+    - "CVPR 2021, 2023, 2024"
+    - "BMVC 2021"
+    - "WACV 2025"
+  conferences:
+    - "CVPR"
+    - "EarthVision"
+    - "WACV"
+    - "BMVC"
+    - "ICCV"
+    - "ECCV"
+    - "NeurIPS 2024"
+  journals:
+    - "IEEE TPAMI"
+    - "ISPRS Journal of Photogrammetry and Remote Sensing"
+    - "IEEE TGRS"
+    - "IEEE TIP"
+    - "IEEE TMM"
+
+skills:
+  - label: "ML systems"
+    items: "Data curation, scenario mining, dataset versioning, imitation learning and reinforcement learning data pipelines, continual learning, train/validation overlap analysis, controlled experiments, and model evaluation."
+  - label: "Computer vision"
+    items: "Semantic segmentation, object and change detection, RGB-D perception, novel-view and outdoor image synthesis, and multimodal geospatial imagery."
+  - label: "Tools"
+    items: "Python, PyTorch, OpenCV, Databricks, AWS; TensorFlow/Keras and MATLAB/Simulink from earlier work."

@@ -8,19 +8,10 @@ tags:
   - machine learning
   - cvpr
 ---
-
-# Reflections on Reviewing Computer Vision Papers
-
-[M. Usman Rafique](urafique.com/)
-
-Jan 20, 2023
-
-
-<img src="/images/blog_2023_1_2.png" alt="A picture of a garden with two benches, a paper can be seen in a corner" width="700"/>
-
-Reviewing a CVPR paper at the scenic [State Botanical Garden of Kentucky](http://arboretum.ca.uky.edu/), December 2019, Lexington, KY.
-
-&nbsp;
+<figure class="post-figure">
+  <img src="/images/blog_2023_1_2.png" alt="Garden benches at the State Botanical Garden of Kentucky with a printed paper resting on a bench" loading="lazy">
+  <figcaption>Reviewing a CVPR paper at the <a href="http://arboretum.ca.uky.edu/">State Botanical Garden of Kentucky</a>, December 2019, Lexington, KY.</figcaption>
+</figure>
 
 In this post, I am documenting my personal lessons on reviewing that I have learned over the last four years. There are many excellent guidelines for reviewing computer vision papers, such as this [great post by Amy Tabb](https://amytabb.com/tips/2019/06/09/how-to-review/) and [CVPR reviewer guidelines](https://cvpr.thecvf.com/Conferences/2023/ReviewerGuidelines). This is my personal guide to writing good reviews. Since I finished CVPR 2023 reviews recently, I thought this is a good time to document the rules that I follow. While these guidelines are related to computer vision, these might be generally applicable to other fields.
 

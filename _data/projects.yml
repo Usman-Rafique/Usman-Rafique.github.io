@@ -1,0 +1,317 @@
+# Curated research & project index for the Homepage (featured: true, ordered by featured_order)
+# and the Research & Projects page (/portfolio/).
+
+- id: llm-limits
+  featured: true
+  featured_order: 1
+  category: research
+  publication_id: mohsin2026fundamental
+  title: "On the Fundamental Limits of LLMs at Scale"
+  authors:
+    - "Muhammad Ahmed Mohsin"
+    - "…"
+    - "M. Usman Rafique"
+    - "…"
+    - "John M. Cioffi"
+  venue: "TMLR, 2026"
+  year: 2026
+  title_url: "/scaling_llm/"
+  image: "/images/tmlr_thumb.png"
+  image_width: 640
+  image_height: 315
+  image_link: "/scaling_llm/"
+  image_alt: "Empirical accuracy curve from On the Fundamental Limits of LLMs at Scale showing model accuracy dropping from above 95% on popular entities to below 40% on long-tail entities."
+  description: "Formalizes five interacting theoretical bounds on LLM scaling—hallucination, context compression, reasoning degradation, retrieval fragility, and multimodal misalignment—pairing formal limits with empirical evidence and practical mitigation directions."
+  links:
+    - label: "Project"
+      url: "/scaling_llm/"
+    - label: "Paper (TMLR)"
+      url: "https://openreview.net/forum?id=BIRDGVrom8"
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2511.12869"
+
+- id: llm-forge
+  featured: true
+  featured_order: 2
+  category: software
+  title: "LLM-Forge"
+  context: "Personal open-source project · 2024"
+  year: 2024
+  title_url: "/llm-forge/"
+  image: "/images/llm_forge_val_loss_thumb.png"
+  image_width: 718
+  image_height: 274
+  image_link: "/llm-forge/"
+  image_alt: "Validation loss curves comparing learning rates 1e-4, 3e-4, and 6e-4 during GPT-2 Medium pretraining in LLM-Forge."
+  description: "Modular PyTorch implementation for pretraining and generating text with GPT-style models from scratch under constrained compute, with YAML configs, unit tests, and training logs. Includes a documented 407M-parameter run on deduplicated FineWeb-Edu (2×24GB GPUs, ~24 hours, reaching 3.38 validation loss across learning-rate comparisons)."
+  links:
+    - label: "Report"
+      url: "/llm-forge/"
+    - label: "Code"
+      url: "https://github.com/Usman-Rafique/llm_forge"
+    - label: "Logs"
+      url: "https://github.com/Usman-Rafique/llm_forge/blob/main/docs/gpt2_logs.md"
+
+- id: s3-dlm
+  featured: true
+  featured_order: 3
+  category: research
+  publication_id: bilal2026s3
+  title: "S3: Stratified Scaling Search for Test-Time in Diffusion Language Models"
+  authors:
+    - "Ahsan Bilal"
+    - "Muhammad Ahmed Mohsin"
+    - "Muhammad Umer"
+    - "Asad Aali"
+    - "Muhammad Usman Khanzada"
+    - "Muhammad Usman Rafique"
+    - "Zihao He"
+    - "Emily Fox"
+    - "Dean F. Hougen"
+  venue: "arXiv preprint, 2026"
+  year: 2026
+  title_url: "https://arxiv.org/abs/2604.06260"
+  image: "/images/s3_thumb.png"
+  image_width: 640
+  image_height: 301
+  image_link: "https://arxiv.org/abs/2604.06260"
+  image_alt: "Overview diagram of S3 trajectory search showing particle expansion, one-step verifier scoring, Srinivasan sampling process resampling, and majority voting."
+  description: "Verifier-guided test-time search for diffusion language models that expands candidate trajectories and selectively resamples during denoising while keeping the underlying model fixed."
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2604.06260"
+
+- id: time-flies
+  featured: true
+  featured_order: 4
+  category: research
+  publication_id: nasri2026time
+  title: "Time Flies: Preserving Temporal Information in Video LLMs at Ultra-Low Token Budgets"
+  authors:
+    - "Ahmed Nasri"
+    - "Ahmed Farrag"
+    - "M. Usman Rafique"
+  venue: "arXiv preprint, 2026"
+  year: 2026
+  title_url: "https://arxiv.org/abs/2612.12221"
+  image: "/images/time_flies_thumb.png"
+  image_width: 640
+  image_height: 408
+  image_link: "https://arxiv.org/abs/2612.12221"
+  image_alt: "TempCompass accuracy retention curves showing temporal reasoning collapsing under extreme token compression while Time Flies preserves temporal accuracy at 1.5% token retention."
+  description: "Self-supervised 39M-parameter video token compressor that factorizes visual latents into shared time-invariant and per-frame time-variant representations to preserve temporal reasoning at 1.5–5% token retention budgets, achieving up to 2.4× faster time-to-first-token (TTFT) on an A100 while reducing prefill FLOPs to 2.5%."
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.12221"
+
+- id: revisiting-nrs
+  featured: true
+  featured_order: 5
+  category: research
+  publication_id: workman2022revisiting
+  title: "Revisiting Near/Remote Sensing with Geospatial Attention"
+  authors:
+    - "Scott Workman"
+    - "M. Usman Rafique"
+    - "Hunter Blanton"
+    - "Nathan Jacobs"
+  venue: "CVPR, 2022"
+  year: 2022
+  title_url: "/revisiting_nrs/"
+  image: "/images/nrs_thumbnail.png"
+  image_width: 642
+  image_height: 322
+  image_link: "/revisiting_nrs/"
+  image_alt: "Overhead image paired with ground-level panoramas illustrating geospatial attention across viewpoints."
+  description: "Geometry-aware attention linking ground-level and overhead imagery for dense scene understanding across five segmentation tasks."
+  links:
+    - label: "Project"
+      url: "/revisiting_nrs/"
+    - label: "Paper"
+      url: "https://openaccess.thecvf.com/content/CVPR2022/papers/Workman_Revisiting_NearRemote_Sensing_With_Geospatial_Attention_CVPR_2022_paper.pdf"
+    - label: "Supplemental"
+      url: "https://openaccess.thecvf.com/content/CVPR2022/supplemental/Workman_Revisiting_NearRemote_Sensing_CVPR_2022_supplemental.pdf"
+
+- id: seen2map
+  featured: false
+  category: research
+  publication_id: zhang2026seen2map
+  title: "Seen2Map: Generative 3D Scene Priors for Active Mapping"
+  authors:
+    - "Jiahui Zhang"
+    - "Feng Qiao"
+    - "M. Usman Rafique"
+    - "Yu Zhang"
+  venue: "arXiv preprint, 2026"
+  year: 2026
+  title_url: "https://arxiv.org/abs/2612.12324"
+  description: "Leverages generative 3D scene priors to guide next-best-view selection for active mapping under movement budgets."
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.12324"
+
+- id: un-guided
+  featured: false
+  category: research
+  publication_id: rafique2021unifying
+  title: "Unifying Guided and Unguided Outdoor Image Synthesis"
+  authors:
+    - "Muhammad Usman Rafique"
+    - "Yu Zhang"
+    - "Benjamin Brodie"
+    - "Nathan Jacobs"
+  venue: "CVPRW (NTIRE), 2021"
+  year: 2021
+  title_url: "/un_guided/"
+  image: "/un_guided/overview.png"
+  image_width: 600
+  image_height: 439
+  image_link: "/un_guided/"
+  image_alt: "Overview of the probabilistic architecture unifying guided and unguided outdoor scene synthesis."
+  description: "Probabilistic formulation unifying guided and unguided outdoor image synthesis across time-of-day, weather, and seasonal variations, released with code and reproducible dataset splits."
+  links:
+    - label: "Project"
+      url: "/un_guided/"
+    - label: "Paper"
+      url: "https://openaccess.thecvf.com/content/CVPR2021W/NTIRE/papers/Rafique_Unifying_Guided_and_Unguided_Outdoor_Image_Synthesis_CVPRW_2021_paper.pdf"
+    - label: "Code"
+      url: "https://github.com/mvrl/un_guided"
+
+- id: gaf
+  featured: false
+  category: research
+  publication_id: rafique2020gaf
+  title: "Generative Appearance Flow: A Hybrid Approach for Outdoor View Synthesis"
+  authors:
+    - "M. Usman Rafique"
+    - "Hunter Blanton"
+    - "Noah Snavely"
+    - "Nathan Jacobs"
+  venue: "BMVC, 2020"
+  year: 2020
+  title_url: "/gaf/"
+  image: "/images/GAF_teaser.jpg"
+  image_width: 512
+  image_height: 239
+  image_link: "/gaf/"
+  image_alt: "Outdoor novel views synthesized by Generative Appearance Flow combining flow-based warping and direct generation."
+  description: "Hybrid view-synthesis network that adaptively fuses flow-based warping and direct pixel synthesis without ground-truth depth supervision, evaluated on KITTI and Brooklyn panoramas."
+  links:
+    - label: "Project"
+      url: "/gaf/"
+    - label: "Paper"
+      url: "https://doi.org/10.5244/c.34.15"
+    - label: "Code"
+      url: "https://github.com/Usman-Rafique/gaf"
+
+- id: sinkhole-segmentation
+  featured: false
+  category: research
+  publication_id: rafique2022sinkholes
+  title: "Automatic Segmentation of Sinkholes Using a Convolutional Neural Network"
+  authors:
+    - "Muhammad Usman Rafique"
+    - "Junfeng Zhu"
+    - "Nathan Jacobs"
+  venue: "Earth and Space Science, 2022"
+  year: 2022
+  title_url: "https://doi.org/10.1029/2021ea002195"
+  description: "Convolutional segmentation of karst sinkholes from elevation and aerial imagery, accompanied by a public Zenodo segmentation dataset."
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.1029/2021ea002195"
+    - label: "Dataset"
+      url: "https://doi.org/10.5281/zenodo.5789436"
+
+- id: fusion-cvprw
+  featured: false
+  category: research
+  publication_id: rafique2019fusion
+  title: "Weakly Supervised Fusion of Multiple Overhead Images"
+  authors:
+    - "Muhammad Usman Rafique"
+    - "Hunter Blanton"
+    - "Nathan Jacobs"
+  venue: "CVPRW (EarthVision), 2019"
+  year: 2019
+  title_url: "/publication/2019-Fusion-CVPRW"
+  image: "/images/fusion_teaser.png"
+  image_width: 512
+  image_height: 312
+  image_link: "/publication/2019-Fusion-CVPRW"
+  image_alt: "Multiple cloud-occluded overhead images fused into a clean composite via weakly supervised pixel-level quality estimation."
+  description: "Learns pixel-level image quality weights to fuse noisy, cloud-occluded overhead imagery using only downstream semantic segmentation labels."
+  links:
+    - label: "Project"
+      url: "/publication/2019-Fusion-CVPRW"
+    - label: "Paper"
+      url: "https://doi.org/10.1109/cvprw.2019.00189"
+    - label: "Code"
+      url: "https://github.com/UkyVision/weakly-supervised-image-fusion"
+
+- id: weak-seg
+  featured: false
+  category: research
+  publication_id: rafique2019building
+  title: "Weakly Supervised Building Segmentation from Aerial Images"
+  authors:
+    - "Muhammad Usman Rafique"
+    - "Nathan Jacobs"
+  venue: "IGARSS, 2019"
+  year: 2019
+  title_url: "/publication/weak-seg"
+  image: "/images/Segmentation_teaser.jpg"
+  image_width: 511
+  image_height: 220
+  image_link: "/publication/weak-seg"
+  image_alt: "Aerial building segmentation masks predicted from bounding-box supervision using bivariate Gaussian probabilistic masks."
+  description: "Translates coarse bounding-box annotations into pixel-level building masks using bivariate Gaussian probabilistic masks and an upper-bound loss."
+  links:
+    - label: "Project"
+      url: "/publication/weak-seg"
+    - label: "Paper"
+      url: "https://doi.org/10.1109/igarss.2019.8898812"
+    - label: "PDF"
+      url: "/files/Weak_Building_Segmentation_Camera_Ready.pdf"
+    - label: "Code"
+      url: "https://github.com/UkyVision/weakly-supervised-segmentation"
+
+- id: cloud20
+  featured: false
+  category: research
+  publication_id: workman2020single
+  title: "Single Image Cloud Detection via Multi-Image Fusion"
+  authors:
+    - "Scott Workman"
+    - "M. Usman Rafique"
+    - "Hunter Blanton"
+    - "Connor Greenwell"
+    - "Nathan Jacobs"
+  venue: "IGARSS, 2020"
+  year: 2020
+  title_url: "/cloud20/"
+  image: "/images/single_cloud.png"
+  image_width: 636
+  image_height: 631
+  image_link: "/cloud20/"
+  image_alt: "Sentinel-2 satellite imagery with cloud masks predicted by an image-quality network trained via multi-image fusion."
+  description: "Bootstraps single-image cloud detection on Sentinel-2 imagery by training an image-quality network via multi-image fusion, reducing manual cloud annotation requirements."
+  links:
+    - label: "Project"
+      url: "/cloud20/"
+    - label: "Paper"
+      url: "https://doi.org/10.1109/igarss39084.2020.9323759"
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2007.15144"
+
+- id: gpt-nano
+  featured: false
+  category: software
+  title: "GPT-Nano"
+  context: "Personal educational implementation · 2023"
+  year: 2023
+  title_url: "https://github.com/Usman-Rafique/GPT-Nano"
+  description: "Character-level GPT-style model and configurable PyTorch training script built from scratch as an educational exercise, acknowledging Andrej Karpathy's nanoGPT educational reference."
+  links:
+    - label: "Code"
+      url: "https://github.com/Usman-Rafique/GPT-Nano"
