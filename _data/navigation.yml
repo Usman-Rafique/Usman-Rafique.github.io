@@ -1,22 +1,12 @@
-# main links links
+# Top-level site navigation
 main:
   - title: "Publications"
     url: /publications/
-
-  #- title: "Talks"
-  #  url: /talks/    
-
-  - title: "Teaching"
-    url: /teaching/    
-    
-  #- title: "Portfolio"
-  #  url: /portfolio/
-        
-  - title: "Blog Posts"
+  - title: "Projects"
+    url: /portfolio/
+  - title: "Writing"
     url: /year-archive/
-    
+  - title: "Experience"
+    url: /experience/
   - title: "CV"
     url: /cv/
-    
-  #- title: "Guide"
-  #  url: /markdown/

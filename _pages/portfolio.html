@@ -1,14 +1,44 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Research & Projects"
 permalink: /portfolio/
-author_profile: true
+redirect_from:
+  - /projects/
+  - /projects
+description: "Selected research papers, preprints, and open-source software by M. Usman Rafique."
 ---
 
-{% include base_path %}
+<p class="page-intro">Curated index of research papers, recent preprints, and personal open-source implementations. For the complete reconciled bibliography of 29 venue-published papers, preprints, dissertation, and dataset, see <a href="{{ '/publications/' | relative_url }}">Publications</a>.</p>
 
+<section aria-labelledby="work-research">
+  <div class="section-header">
+    <h2 id="work-research">Research &amp; Preprints</h2>
+    <a class="section-header__link" href="{{ '/publications/' | relative_url }}">Complete bibliography</a>
+  </div>
+  <div class="work-list">
+    {% assign featured_research = site.data.projects | where: "category", "research" | where: "featured", true | sort: "featured_order" %}
+    {% for item in featured_research %}
+      {% assign is_eager = false %}
+      {% if forloop.first %}{% assign is_eager = true %}{% endif %}
+      {% include work-row.html item=item eager=is_eager heading_level="h3" %}
+    {% endfor %}
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
+    {% assign other_research = site.data.projects | where: "category", "research" | where: "featured", false %}
+    {% for item in other_research %}
+      {% include work-row.html item=item heading_level="h3" %}
+    {% endfor %}
+  </div>
+</section>
 
+<section class="home-section" aria-labelledby="work-software">
+  <div class="section-header">
+    <h2 id="work-software">Open-Source Software &amp; Implementations</h2>
+    <a class="section-header__link" href="https://github.com/Usman-Rafique">GitHub</a>
+  </div>
+  <div class="work-list">
+    {% assign software_items = site.data.projects | where: "category", "software" %}
+    {% for item in software_items %}
+      {% include work-row.html item=item heading_level="h3" %}
+    {% endfor %}
+  </div>
+</section>

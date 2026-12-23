@@ -2,11 +2,31 @@
 layout: archive
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
+description: "Courses taught, student mentoring, and teaching materials by M. Usman Rafique."
 ---
 
-{% include base_path %}
+<p class="page-intro">University instruction and project mentoring across electrical engineering, robotics, and embedded systems. Archival course materials from Air University are also preserved on my <a href="https://sites.google.com/site/mtsengg/">earlier teaching site</a>.</p>
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<ul class="dated-list">
+  <li class="dated-row">
+    <span class="dated-row__date">2016 – 2018</span>
+    <div class="dated-row__content">
+      <a class="dated-row__title" href="{{ '/teaching/uk-1' | relative_url }}">Graduate Student Instructor, University of Kentucky</a>
+      <p class="dated-row__summary">Department of Electrical and Computer Engineering. Co-taught ECE Capstone Design I and II with lectures, team mentoring, grading, and presentation reviews.</p>
+    </div>
+  </li>
+  <li class="dated-row">
+    <span class="dated-row__date">2015 – 2016</span>
+    <div class="dated-row__content">
+      <span class="dated-row__heading">Teaching Assistant, Hong Kong Polytechnic University</span>
+      <p class="dated-row__summary">Graduate Introduction to Robotics; supported lab sessions and mobile-robot projects.</p>
+    </div>
+  </li>
+  <li class="dated-row">
+    <span class="dated-row__date">2010 – 2015</span>
+    <div class="dated-row__content">
+      <a class="dated-row__title" href="{{ '/teaching/au-1' | relative_url }}">Lecturer, Air University (Islamabad)</a>
+      <p class="dated-row__summary">Department of Mechatronics Engineering. Taught Embedded Systems, Mechatronic System Design, and Applied Mechatronics; supervised senior design projects, autonomous line-tracking robot competitions, and Shell Eco-Marathon Asia teams.</p>
+    </div>
+  </li>
+</ul>

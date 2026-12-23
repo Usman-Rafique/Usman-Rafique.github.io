@@ -6,9 +6,13 @@ excerpt: 'This paper proposes an image fusion method to combine multiple overhea
 date: 2019-06-01
 venue: 'IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), EarthVision'
 ---
-&emsp; &emsp; &emsp; [Muhammad Usman Rafique](http://urafique.com), &emsp; [Hunter Blanton](hblanton.github.io/), &emsp; [Nathan Jacobs](https://jacobsn.github.io/)
+[Muhammad Usman Rafique](https://urafique.com/), [Hunter Blanton](https://hblanton.github.io/), [Nathan Jacobs](https://jacobsn.github.io/)
 
-##  &emsp;  &emsp;  &emsp; &emsp;  &emsp; &emsp;  &emsp;   &emsp; [[Paper]](http://openaccess.thecvf.com/content_CVPRW_2019/papers/EarthVision/Rafique_Weakly_Supervised_Fusion_of_Multiple_Overhead_Images_CVPRW_2019_paper.pdf)   &emsp;  &emsp;      [[Code]](https://github.com/UkyVision/weakly-supervised-image-fusion)
+<p class="artifact-links">
+  <a href="https://openaccess.thecvf.com/content_CVPRW_2019/papers/EarthVision/Rafique_Weakly_Supervised_Fusion_of_Multiple_Overhead_Images_CVPRW_2019_paper.pdf">[Paper]</a>
+  <a href="https://doi.org/10.1109/cvprw.2019.00189">[DOI]</a>
+  <a href="https://github.com/UkyVision/weakly-supervised-image-fusion">[Code]</a>
+</p>
 
 ## Overview
 ![Fusion overview](/images/fusion19.png)
